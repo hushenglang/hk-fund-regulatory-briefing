@@ -1,154 +1,162 @@
 {
-  "periodId": "2026-11-29",
+  "periodId": "2026-12-06",
   "regulatory": {
-    "title": "数字资产结算平台已上线，半日交易日交收明年实施",
-    "summary": "CMU 数字资产平台已支持代币化债务工具；港交所宣布半日交易日结算将于2027年1月29日实施。基金扩展仍是未来方向，境外上市备案公示属于程序进展。",
-    "analysis": "本期三项监管更新的法律状态不同：CMU 平台现已支持代币化债务；半日交易日结算是未来实施安排；境外上市补充材料公示不是项目获批。基金管理人可按具体产品和托管安排识别业务关联，不应将未来功能或程序公示视为现行义务或审批完成。",
+    "title": "销售调查有明确报送节点；处罚细则仍在征求意见",
+    "summary": "香港第1／4类中介人的2026年度非交易所产品销售调查已公布；内地内幕交易与未公开信息交易处罚细则仍属草案。",
+    "analysis": "本期七项监管更新涉及现行调查通函、风险提示、产品扩展、未来市场安排和征求意见稿，法律状态不同。对兼持第1／4类资格的基金管理人，最直接的是核查2026年度非交易所产品销售调查范围及分档报送日期；第9类牌照本身不是触发条件。内地两项处罚细则尚未生效，香港人民币柜台费用安排仍待批准。美国代理投票指引只对相关美国业务适用。",
     "sources": [
       [
-        "HKMA：CMU 数字资产平台",
-        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+        "SFC／HKMA：2026年度联合产品调查",
+        "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261202-1-EN/20261202-1-EN.pdf"
       ],
       [
-        "HKEX：半日交易日结算通告",
-        "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_086_Eng_2026.pdf"
+        "CSRC：内幕交易细则征求意见",
+        "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml"
       ],
       [
-        "CSRC：本周境外上市备案补充材料",
-        "https://www.csrc.gov.cn/csrc/c100098/c7673582/content.shtml"
+        "CSRC：未公开信息交易细则征求意见",
+        "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml"
+      ],
+      [
+        "SEC：代理投票责任补充指引",
+        "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
       ]
     ],
-    "overviewTitle": "区分已上线平台、未来交收安排与备案程序",
-    "overviewSummary": "先核对代币化债券及半日交易日敞口，再落实服务机构的资金和指示安排。"
+    "overviewTitle": "先处理销售调查，持续跟踪草案与未来安排",
+    "overviewSummary": "按产品、客户和牌照核对调查；把内地征求意见稿及港交所2027年计划列为跟踪事项。"
   },
   "enforcement": {
-    "title": "客户资产、上市公司治理及私募日常控制需要可核验证据",
-    "summary": "香港限制通知涉及客户资金缺口，港交所处分涉及关联财务资助与披露；内地私募措施集中出现适当性、关联交易、报送及记录问题。各项法律程序需区分。",
-    "analysis": "本期21项执法与判例资料覆盖香港监管限制通知和上市规则纪律处分、内地行政监管措施、美国 SEC 民事起诉及判决。大越限制通知是调查中的措施；SEC 起诉亦非最终事实认定。案例可用于抽查客户资产对账、授权、关联交易程序和投资者适当性档案，不得跨法域直接套用具体义务，也不足以推断执法长期趋势。",
+    "title": "私募自融、明股实债及适当性缺口值得定向复核",
+    "summary": "本周公开的内地措施涉及基金自融、明股实债、外部人员参与募集及档案缺失；香港和美国案例另涉及披露与中介人职责。",
+    "analysis": "本期16项判例与执法材料按公告或公开日收录。内地多个私募管理人被指出自融、明股实债、关联方混同、适当性和披露缺失；SFC胜城国际为民事起诉而非裁定；SEC代理基金经理判决于11月19日作出，12月2日才发布诉讼公告。可据此抽查资金用途、募集与信息披露，但应区分法域及程序，不推断长期趋势。",
     "sources": [
       [
-        "SFC：大越金融集团限制通知",
-        "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197"
+        "SFC：胜城国际法律程序",
+        "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR205"
       ],
       [
-        "HKEX：中国恒大及恒大物业纪律处分",
-        "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261126news?sc_lang=en"
+        "青海证监局：开创汇富警示函",
+        "https://www.csrc.gov.cn/qinghai/c104510/c7675028/content.shtml"
       ],
       [
-        "江苏证监局：苏州金沙江朝华监管措施",
-        "https://www.csrc.gov.cn/jiangsu/c103894/c7673593/content.shtml"
+        "宁夏证监局：银川凤凰天宇警示函",
+        "https://www.csrc.gov.cn/ningxia/c104434/c7675209/content.shtml"
       ],
       [
-        "本期完整判例及执法资料",
-        "archive/2026-11-29-cases.html"
+        "本期判例及执法",
+        "archive/2026-12-06-cases.html"
       ]
     ],
-    "overviewTitle": "资金、关联交易与披露控制是本期样本焦点",
-    "overviewSummary": "对照实际产品和业务抽查执行证据，并标明限制通知、纪律处分与民事起诉的不同法律状态。"
+    "overviewTitle": "资金用途与募集控制是本期私募样本重点",
+    "overviewSummary": "重点核对基金投资结构、关联方资金流、投资者资料及信息披露；起诉与判决状态分别标明。"
   },
   "focus": [
     {
-      "id": "change",
-      "title": "确认代币化债券及半日结算对现有基金的影响",
-      "summary": "优先识别实际持仓和交易敞口；已上线的债务工具平台与明年实施的半日结算分别管理。",
-      "action": "与托管机构核对证券登记、现金代币、结算时限及半日交易日资金安排。",
+      "id": "survey",
+      "title": "确认2026年度联合产品调查的适用范围",
+      "summary": "根据第1／4类资格、客户类型和非交易所产品销售情况判断A/B/C部要求。",
+      "action": "核对2026年度交易数据及报告口径，记录2027年1月15日、2月19日、3月5日对应的适用截止日。",
       "sources": [
         [
-          "本期监管更新",
-          "archive/2026-11-29-regulatory.html"
+          "SFC／HKMA：2026年度联合产品调查",
+          "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261202-1-EN/20261202-1-EN.pdf"
         ],
         [
-          "HKMA：CMU 数字资产平台",
-          "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+          "本期监管更新",
+          "archive/2026-12-06-regulatory.html"
         ]
       ]
     },
     {
       "id": "controls",
-      "title": "抽查客户资产、关联交易和投资者档案",
-      "summary": "本期香港与内地案例分别提示资金、披露和日常控制缺口；按法域和产品选择可比样本。",
-      "action": "检查客户资产对账及异常升级、关联交易审批和披露、适当性证明及资料留存。",
+      "title": "选样检查基金资金用途与投资者适当性",
+      "summary": "本期内地措施呈现自融、明股实债、外部人员参与募集和档案不全等缺口。",
+      "action": "对适用业务选样，复核底层投资、借款条款、关联方、投资者证明及双录记录。",
       "sources": [
         [
+          "青海证监局：开创汇富警示函",
+          "https://www.csrc.gov.cn/qinghai/c104510/c7675028/content.shtml"
+        ],
+        [
+          "宁夏证监局：银川凤凰天宇警示函",
+          "https://www.csrc.gov.cn/ningxia/c104434/c7675209/content.shtml"
+        ],
+        [
           "本期判例及执法",
-          "archive/2026-11-29-cases.html"
-        ],
-        [
-          "SFC：大越金融集团限制通知",
-          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197"
-        ],
-        [
-          "江苏证监局：苏州金沙江朝华监管措施",
-          "https://www.csrc.gov.cn/jiangsu/c103894/c7673593/content.shtml"
+          "archive/2026-12-06-cases.html"
         ]
       ]
     },
     {
-      "id": "ai",
-      "title": "法律 AI 输出须核对具体依据和适用事实",
-      "summary": "本周产品方研究强调判决要旨、引用及模型测试边界；将其作为审阅方法参考。",
-      "action": "对 AI 辅助的公开资讯摘要核查原始出处、法律状态和事实匹配；敏感材料使用遵循既有要求。",
+      "id": "status",
+      "title": "把草案、起诉与终局判决分别标注",
+      "summary": "本期同时涉及内地征求意见稿、香港民事起诉和美国较早作出的判决。",
+      "action": "对外资料逐项列示发布日期、原决定日及法律状态。",
       "sources": [
         [
-          "LexisNexis：判决要旨核验",
-          "https://www.lexisnexis.com/news/en/legal-ai-in-2027-from-good-law-to-the-right-holding"
+          "CSRC：内幕交易细则征求意见",
+          "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml"
+        ],
+        [
+          "SFC：胜城国际法律程序",
+          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR205"
         ]
       ]
     }
   ],
   "strategies": [
     {
-      "title": "建立代币化债券投资的服务机构核查清单",
-      "summary": "对拟投资的产品逐项确认托管和结算能力，不把未来基金扩展当作现成安排。",
-      "outcome": "在交易前明确证券和现金交收链条。",
+      "title": "分档准备联合产品调查报送",
+      "summary": "先确认主体和范围，再按销售规模准备对应问卷。",
+      "outcome": "在适用截止日前完成准确报送。",
       "sources": [
         [
-          "HKMA：CMU 数字资产平台",
-          "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+          "SFC／HKMA：2026年度联合产品调查",
+          "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261202-1-EN/20261202-1-EN.pdf"
         ]
       ]
     },
     {
-      "title": "提前安排半日交易日交收资源",
-      "summary": "与清算及托管服务机构确认系统、资金及人员在2027年1月29日前的准备。",
-      "outcome": "避免半日交易日到期交收延误。",
+      "title": "对私募资金流和底层结构开展定向抽查",
+      "summary": "以内地案例作控制参考，逐一映射实际业务及适用法。",
+      "outcome": "识别资金用途、关联交易和披露记录的具体缺口。",
       "sources": [
         [
-          "HKEX：半日交易日结算通告",
-          "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_086_Eng_2026.pdf"
-        ]
-      ]
-    },
-    {
-      "title": "用本期案例开展定向控制抽查",
-      "summary": "在可比法域与产品中选样，检查客户资产、关联交易、披露和适当性证据。",
-      "outcome": "形成具体问题和整改责任，避免笼统套用其他法域结论。",
-      "sources": [
-        [
-          "SFC：大越金融集团限制通知",
-          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR197"
+          "青海证监局：开创汇富警示函",
+          "https://www.csrc.gov.cn/qinghai/c104510/c7675028/content.shtml"
         ],
         [
-          "HKEX：中国恒大及恒大物业纪律处分",
-          "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261126news?sc_lang=en"
-        ],
-        [
-          "江苏证监局：苏州金沙江朝华监管措施",
-          "https://www.csrc.gov.cn/jiangsu/c103894/c7673593/content.shtml"
+          "宁夏证监局：银川凤凰天宇警示函",
+          "https://www.csrc.gov.cn/ningxia/c104434/c7675209/content.shtml"
         ]
       ]
     },
     {
-      "title": "把本期公开资料纳入前台及法规部培训提纲",
-      "summary": "按已核实来源讲解公告日期、决定日期及法律程序状态。",
-      "outcome": "提高同事核对来源与法律状态的准确性。",
+      "title": "将征求意见稿纳入观察清单",
+      "summary": "跟踪正式规则，不将拟议处罚细则视为当前新增义务。",
+      "outcome": "规则最终发布后可迅速比对控制变化。",
       "sources": [
         [
-          "本期判例及执法",
-          "archive/2026-11-29-cases.html"
+          "CSRC：内幕交易细则征求意见",
+          "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml"
+        ],
+        [
+          "CSRC：未公开信息交易细则征求意见",
+          "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml"
+        ]
+      ]
+    },
+    {
+      "title": "为前台与法规部制作来源核对提纲",
+      "summary": "用本期公告说明调查主体、案件程序及历史判决公告的不同日期。",
+      "outcome": "减少将旧事件误作本周裁定的风险。",
+      "sources": [
+        [
+          "本期周报",
+          "archive/2026-12-06.html"
         ]
       ]
     }
   ],
-  "previewNote": "布局及表述示例，依据2026.11.23–11.29公开资料；合同历史参考不作为本周新闻。"
+  "previewNote": "布局及表述示例，依据2026.11.30–12.06公开资料；合同历史参考不作为本周新闻。"
 }

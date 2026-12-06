@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-07",
   "items": [
     {
       "id": "hk-banking-misc-amendments-2026",
@@ -125,6 +125,40 @@
         {
           "label": "美国政府出版局 提案原文",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3671is/html/BILLS-119s3671is.htm"
+        }
+      ]
+    },
+    {
+      "id": "cn-insider-trading-penalty-consultation-2026",
+      "jurisdiction": "内地",
+      "title": "内幕交易案件行政处罚实施规则征求意见",
+      "updateDate": "2026-12-04",
+      "stage": "公开征求意见",
+      "stageRecord": "证监会12月4日公布36条征求意见稿；尚未发布正式规则。",
+      "summary": "拟细化内幕信息、知情人、行为构成和处罚裁量，并与相关刑事司法解释衔接。",
+      "businessFocus": "关注Pre-IPO、基石投资及上市公司交易的敏感信息接触和交易隔离。",
+      "nextStep": "跟踪正式文本及实施日期，按适用业务评估控制流程。",
+      "sources": [
+        {
+          "label": "CSRC 12月4日公告",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml"
+        }
+      ]
+    },
+    {
+      "id": "cn-nonpublic-information-trading-penalty-consultation-2026",
+      "jurisdiction": "内地",
+      "title": "利用未公开信息交易案件行政处罚实施规则征求意见",
+      "updateDate": "2026-12-04",
+      "stage": "公开征求意见",
+      "stageRecord": "证监会12月4日公布24条征求意见稿；尚未发布正式规则。",
+      "summary": "拟细化违法主体、未公开信息、趋同交易和处罚裁量，官方说明不新增违法类型或扩大量罚空间。",
+      "businessFocus": "关注基金投资决策资料、交易计划及人员账户监测。",
+      "nextStep": "跟踪正式文本及实施日期，区分既有法定义务与拟议细则。",
+      "sources": [
+        {
+          "label": "CSRC 12月4日公告",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml"
         }
       ]
     }
