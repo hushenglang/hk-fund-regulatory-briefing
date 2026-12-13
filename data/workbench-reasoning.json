@@ -1,6 +1,6 @@
 {
-  "periodId": "2026-12-06",
-  "reviewedAt": "2026-12-07",
+  "periodId": "2026-12-13",
+  "reviewedAt": "2026-12-14",
   "knowledge": [
     {
       "id": "C1",
@@ -55,81 +55,81 @@
     },
     {
       "id": "K1",
-      "module": "监管更新",
-      "title": "2026年度联合产品销售调查",
-      "publisher": "香港证监会／金管局",
-      "date": "2026-12-04",
-      "kind": "官方联合通函",
+      "module": "立法动态",
+      "title": "基金税务优惠修例获立法会通过",
+      "publisher": "香港特区政府",
+      "date": "2026-12-09",
+      "kind": "法案通过公告",
       "region": "香港",
-      "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261202-1-EN/20261202-1-EN.pdf",
-      "fact": "持第1或第4类资格且在调查范围的中介人，按销售和交易额交A、B或C部；截止日分别为2027年1月15日、2月19日、3月5日。"
+      "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+      "fact": "修例扩大基金及合资格投资范围，加入税务申报及经济实质要求；有关措施适用于2025/26及其后课税年度。"
     },
     {
       "id": "K2",
       "module": "监管更新",
-      "title": "未公开信息交易处罚细则征求意见",
-      "publisher": "中国证监会",
-      "date": "2026-12-04",
-      "kind": "征求意见稿",
-      "region": "内地",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
-      "fact": "拟细化趋同交易、违法主体及量罚；尚未生效。"
+      "title": "GEM并入主板及受限制交易机制咨询",
+      "publisher": "HKEX",
+      "date": "2026-12-11",
+      "kind": "咨询文件",
+      "region": "香港",
+      "url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en",
+      "fact": "拟设主板18D章及受限制交易机制；2027年2月12日截止意见。"
     },
     {
       "id": "K3",
       "module": "判例及执法",
-      "title": "青海开创汇富监管措施",
-      "publisher": "青海证监局",
-      "date": "2026-12-01决定；12月4日公开",
-      "kind": "行政监管措施",
-      "region": "内地",
-      "url": "https://www.csrc.gov.cn/qinghai/c104510/c7675028/content.shtml",
-      "fact": "基金自融自用、超期限及比例借款、无关业务。"
+      "title": "SFC徐涛员工交易纪律处分",
+      "publisher": "SFC",
+      "date": "2026-12-09",
+      "kind": "牌照纪律处分",
+      "region": "香港",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210",
+      "fact": "前持牌代表因个人交易及伪造账户结单被禁入21个月。"
     },
     {
       "id": "K4",
       "module": "判例及执法",
-      "title": "宁夏银川凤凰天宇警示函",
-      "publisher": "宁夏证监局",
-      "date": "2026-12-04",
-      "kind": "行政监管措施",
+      "title": "宁波国钰基金财产挪用监管措施",
+      "publisher": "宁波证监局",
+      "date": "2026-12-09公开；12月8日决定",
+      "kind": "警示函",
       "region": "内地",
-      "url": "https://www.csrc.gov.cn/ningxia/c104434/c7675209/content.shtml",
-      "fact": "私募基金财产用于明股实债投资。"
+      "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml",
+      "fact": "监管局指出挪用基金财产、关联混同、适当性及披露缺口。"
     },
     {
       "id": "K5",
-      "module": "判例及执法",
-      "title": "SEC代理基金经理民事终局判决公告",
-      "publisher": "美国SEC",
-      "date": "2026-11-19判决；12月2日公告",
-      "kind": "民事终局判决",
+      "module": "监管更新",
+      "title": "SEC投资顾问留档提案",
+      "publisher": "SEC",
+      "date": "2026-12-10",
+      "kind": "征求意见提案",
       "region": "美国",
-      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26697",
-      "fact": "SEC本周公布三名代理基金经理在2023年起诉案件中的民事终局判决；判决原日期不在本周。"
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "fact": "拟修订投资顾问留档及非批准渠道通信规则，尚未生效。"
     }
   ],
   "judgments": [
     {
       "id": "J1",
-      "key": "survey",
-      "category": "监管变化",
-      "title": "非交易所产品销售调查须按牌照、客户及销售范围判断",
-      "observation": "SFC与HKMA本周公布2026年度调查和分档截止日。",
-      "impact": "兼持第1／4类牌照的基金管理人如销售相关产品，应核对报送义务及数据完整性。",
-      "qualification": "第9类牌照本身不触发调查；须按通函定义逐项判断。",
+      "key": "tax",
+      "category": "立法变化",
+      "title": "基金税务优惠扩展伴随申报与实质要求",
+      "observation": "香港立法会本周通过相关修例，政府称措施适用于2025/26及其后课税年度。",
+      "impact": "基金及附带权益安排需同时评估优惠资格和新增申报、实质证明。",
+      "qualification": "实施细节待税务局指引及最终刊宪文本；不得仅据新闻稿作个案税务判断。",
       "sourceIds": [
         "K1"
       ]
     },
     {
       "id": "J2",
-      "key": "fund-controls",
+      "key": "staff-fund-controls",
       "category": "执法关注点",
-      "title": "内地私募基金自融和明股实债风险在本周样本中突出",
-      "observation": "两地证监局公开不同管理人将基金资金用于自融或明股实债的监管措施。",
-      "impact": "可对照基金投资结构、借款比例和关联方关系开展检查。",
-      "qualification": "仅为本周内地样本，不能据此推断香港规则或长期执法趋势。",
+      "title": "员工交易隐瞒与基金财产隔离缺口均见于本周措施",
+      "observation": "SFC对资产管理机构前代表作出纪律处分；宁波证监局公布基金财产挪用警示函。",
+      "impact": "相关机构可复核员工外部账户、预先审批、结单核查及基金资金流。",
+      "qualification": "两案分属不同法域和程序，不能推断统一规则或长期趋势。",
       "sourceIds": [
         "K3",
         "K4"
@@ -164,23 +164,23 @@
   "strategies": [
     {
       "id": "S1",
-      "title": "核对联合调查适用性并准备销售数据",
+      "title": "复核基金税务优惠适用及证明材料",
       "judgmentIds": [
         "J1"
       ],
-      "rationale": "通函明确主体和分档提交时间，宜在2026年销售期结束前厘清数据口径。",
-      "condition": "适用于持第1／4类牌照或注册资格且面向范围内客户销售非交易所产品的机构。",
-      "action": "确认适用主体和客户、产品、交易额口径，按A/B/C部要求准备WINGS报送。"
+      "rationale": "修例已获通过，同时引入申报和实质要求。",
+      "condition": "涉及香港基金豁免、家族投资工具或附带权益的业务。",
+      "action": "按最终条文和税务局指引核对基金定义、合资格投资、申报及香港实质记录。"
     },
     {
       "id": "S2",
-      "title": "针对自融、明股实债和未公开信息交易开展范围核查",
+      "title": "抽查员工交易与基金财产隔离",
       "judgmentIds": [
         "J2"
       ],
-      "rationale": "本期监管措施提供可检视的投资结构风险点，征求意见稿显示未公开信息交易裁量细则仍在形成。",
-      "condition": "先区分内地业务与香港业务的适用法，并核对实际产品和交易。",
-      "action": "抽查基金底层投资、借款期限及比例、关联方资金流和交易前信息隔离记录。"
+      "rationale": "本周两类措施提供具体控制缺口。",
+      "condition": "按香港及内地业务分别确认适用要求。",
+      "action": "核对外部证券账户、结单真实性、预先审批及基金与关联方资金往来。"
     },
     {
       "id": "S3",
@@ -206,7 +206,7 @@
   "training": [
     {
       "id": "T1",
-      "title": "第1／4类中介人的2026联合产品调查",
+      "title": "基金税务修例与申报证据",
       "audiences": [
         "前台同事",
         "法规部"
@@ -216,10 +216,10 @@
         "K1"
       ],
       "objectives": [
-        "识别适用牌照、产品和客户范围。",
-        "区分A/B/C部提交条件及截止日。"
+        "区分已获通过修例与待发实施指引。",
+        "列出优惠资格、申报和经济实质所需的证据。"
       ],
-      "exercise": "以兼持第1／4／9类牌照的管理人为例，列出判定是否申报所需的销售数据。"
+      "exercise": "以假设私募基金架构列出需要向税务顾问进一步核实的问题。"
     },
     {
       "id": "T2",
