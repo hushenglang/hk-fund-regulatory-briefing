@@ -1,166 +1,166 @@
 {
-  "periodId": "2026-12-13",
+  "periodId": "2026-12-20",
   "regulatory": {
-    "title": "基金税务优惠修例获通过；GEM改革仍在咨询",
-    "summary": "香港基金税务修例已获立法会通过；港交所提出主板18D章及受限制交易机制；SEC留档改动仍属提案。",
-    "analysis": "基金税务修例对香港私募基金最直接，需核对优惠资格、申报及实质要求。港交所咨询可能影响GEM与停牌证券流动性，2027年2月12日截止意见。SEC提案只对相关美国业务适用，不能当作现行义务变化。",
+    "title": "客户资料事故通报与基金税制刊宪",
+    "summary": "SFC重申客户资料外泄即时报告；基金税制修订刊宪并取消附带权益基金核证；HKEX年度检视与SEC市场结构修订影响相关投资业务。",
+    "analysis": "香港持牌机构优先检查资料保护、事故升级和外判管理。基金税务优惠按刊宪条例及税务局指引核对；美国NMS修订在联邦公报刊登180日后才生效。HKEX年度检视对基金经理主要是被投企业尽调参考。",
     "sources": [
       [
-        "香港政府：基金税务修例通过",
-        "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
+        "SFC：客户资料保护通函",
+        "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86"
       ],
       [
-        "HKEX：GEM及受限制交易机制咨询",
-        "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en"
+        "香港政府：基金税制刊宪",
+        "https://www.info.gov.hk/gia/general/202612/18/P2026121700515.htm"
       ],
       [
-        "SEC：投资顾问留档提案",
-        "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+        "SEC：NMS修订",
+        "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
       ],
       [
         "本期监管更新",
-        "archive/2026-12-13-regulatory.html"
+        "archive/2026-12-20-regulatory.html"
       ]
     ],
-    "overviewTitle": "优先核对基金税务修例，再跟踪上市与美国草案",
-    "overviewSummary": "按正式条文和实施指引评估税务安排；对咨询文本保留观察。"
+    "overviewTitle": "先处理客户资料事故流程与税务适用核对",
+    "overviewSummary": "将直接义务、拟生效规则及间接投资影响分别记录。"
   },
   "enforcement": {
-    "title": "员工交易与基金财产控制是本期显著样本",
-    "summary": "香港处分涉及隐瞒员工交易；内地多起私募措施涉及财产隔离、适当性和披露。",
-    "analysis": "SFC对前持牌代表作21个月禁入，MMT对既有内幕交易裁定施加制裁，并因IPO操纵嫌疑指示停牌，三者法律状态不同。内地多地措施涉及挪用、混同、员工跟投和适当性。美国Sisu判决于上月作出，本周仅发布公告。",
+    "title": "客户资产、私募赎回与募集宣传均有具体处分",
+    "summary": "SFC永久禁入案涉及客户股票；北京私募基金赎回和从业资格问题，青岛私募公开宣传及保本承诺，SEC顾问13D披露处分。",
+    "analysis": "SFC案属牌照纪律处分。内地警示函和责令改正属行政监管措施。美国民事起诉、拟议和解及此前作出的法院判决分别标明法律状态和原日期。",
     "sources": [
       [
-        "SFC：徐涛纪律处分",
-        "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210"
+        "SFC：潘高峰纪律处分",
+        "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/enforcement-news/doc?refNo=26PR213"
       ],
       [
-        "宁波证监局：宁波国钰警示函",
-        "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml"
+        "北京证监局：和通天下",
+        "https://www.csrc.gov.cn/beijing/c105547/c7678665/content.shtml"
       ],
       [
-        "SFC：潘迪生MMT命令",
-        "https://apps.sfc.hk/edistributionWeb/gateway/TC/news-and-announcements/news/doc?refNo=26PR209"
+        "青岛证监局：星荣宸",
+        "https://www.csrc.gov.cn/qingdao/c104028/c7678458/content.shtml"
       ],
       [
         "本期判例及执法",
-        "archive/2026-12-13-cases.html"
+        "archive/2026-12-20-cases.html"
       ]
     ],
-    "overviewTitle": "先核查员工交易和基金财产流向",
-    "overviewSummary": "记录外部账户、审批、结单真实性、底层资金用途及适当性证据。"
+    "overviewTitle": "抽查客户资产授权、赎回及私募推介",
+    "overviewSummary": "按不同法域、产品和程序状态开展有针对性的复核。"
   },
   "focus": [
     {
-      "id": "tax",
-      "title": "复核基金税务豁免与实质材料",
-      "summary": "优惠范围扩展与新申报要求同步出现。",
-      "action": "把基金架构、投资标的和实质活动证据与最终条文逐项比对。",
+      "id": "data",
+      "title": "客户资料外泄通报",
+      "summary": "SFC本周通函强调实际或疑似外泄的即时报告。",
+      "action": "核对系统日志、访问权限、供应商合同、升级和客户通知步骤。",
       "sources": [
         [
-          "香港政府：基金税务修例通过",
-          "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
+          "SFC通函",
+          "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86"
         ],
         [
           "本期监管更新",
-          "archive/2026-12-13-regulatory.html"
+          "archive/2026-12-20-regulatory.html"
+        ]
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "基金税务优惠与核证变化",
+      "summary": "条例本周刊宪，附带权益基金核证自2025/26课税年度取消。",
+      "action": "逐基金核对优惠资格、申报、经济实质及税务指引。",
+      "sources": [
+        [
+          "香港政府公告",
+          "https://www.info.gov.hk/gia/general/202612/18/P2026121700515.htm"
+        ],
+        [
+          "HKMA说明",
+          "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261218-3/"
         ]
       ]
     },
     {
       "id": "controls",
-      "title": "定向检查员工交易及基金资金流",
-      "summary": "本期香港及内地措施分别暴露隐瞒交易和财产隔离问题。",
-      "action": "抽查外部账户结单、审批记录、关联交易及披露台账。",
+      "title": "客户资产及私募运营",
+      "summary": "香港处分与内地监管措施涉及资产转移、赎回及募集宣传。",
+      "action": "抽查授权、合同履行、募集渠道和风险提示记录。",
       "sources": [
         [
-          "SFC：徐涛纪律处分",
-          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210"
+          "SFC处分",
+          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/enforcement-news/doc?refNo=26PR213"
         ],
         [
-          "宁波证监局：宁波国钰警示函",
-          "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml"
+          "北京证监局警示函",
+          "https://www.csrc.gov.cn/beijing/c105547/c7678665/content.shtml"
         ],
         [
-          "本期判例及执法",
-          "archive/2026-12-13-cases.html"
-        ]
-      ]
-    },
-    {
-      "id": "status",
-      "title": "在对外资料中标明法律状态",
-      "summary": "本期同时有立法通过、规则咨询、调查停牌及终局判决公告。",
-      "action": "分别写明公告日、决定或判决日及当前程序。",
-      "sources": [
-        [
-          "香港政府：基金税务修例通过",
-          "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
-        ],
-        [
-          "HKEX：GEM及受限制交易机制咨询",
-          "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en"
-        ],
-        [
-          "SFC：上海汇舸停牌",
-          "https://apps.sfc.hk/edistributionWeb/gateway/TC/news-and-announcements/news/doc?refNo=26PR208"
+          "青岛证监局警示函",
+          "https://www.csrc.gov.cn/qingdao/c104028/c7678458/content.shtml"
         ]
       ]
     }
   ],
   "strategies": [
     {
-      "title": "按正式文本评估税务架构",
-      "summary": "由税务及法规团队确认优惠资格、申报和实质要求。",
-      "outcome": "形成具体基金的适用性与证据清单。",
+      "title": "校准资料事故处理流程",
+      "summary": "为客户资料实际或疑似外泄设置报告、通知和留痕步骤。",
+      "outcome": "形成适用于持牌机构的事故响应清单。",
       "sources": [
         [
-          "香港政府：基金税务修例通过",
-          "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
+          "SFC通函",
+          "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86"
         ]
       ]
     },
     {
-      "title": "加强员工交易及资金隔离抽查",
-      "summary": "按实际法域和产品抽样核对账户、审批、结单及资金用途。",
-      "outcome": "识别可整改的控制缺口。",
+      "title": "复核税务优惠资格",
+      "summary": "根据本周刊宪修订与后续行政指引评估基金及附带权益安排。",
+      "outcome": "形成逐基金资格和证据清单。",
       "sources": [
         [
-          "SFC：徐涛纪律处分",
-          "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210"
+          "政府公告",
+          "https://www.info.gov.hk/gia/general/202612/18/P2026121700515.htm"
         ],
         [
-          "宁波证监局：宁波国钰警示函",
-          "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml"
+          "HKMA说明",
+          "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261218-3/"
         ]
       ]
     },
     {
-      "title": "跟踪GEM与SEC咨询",
-      "summary": "把拟议要求单列观察，不提前按提案调整现行控制。",
-      "outcome": "正式规则发布后可迅速比对差异。",
+      "title": "定向抽查私募募集与运营",
+      "summary": "按具体法域核查赎回、杠杆、合规岗位和宣传材料。",
+      "outcome": "识别可纠正的控制缺口。",
       "sources": [
         [
-          "HKEX：GEM及受限制交易机制咨询",
-          "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en"
+          "北京证监局",
+          "https://www.csrc.gov.cn/beijing/c105547/c7678659/content.shtml"
         ],
         [
-          "SEC：投资顾问留档提案",
-          "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+          "吉林证监局",
+          "https://www.csrc.gov.cn/jilin/c103788/c7678379/content.shtml"
+        ],
+        [
+          "青岛证监局",
+          "https://www.csrc.gov.cn/qingdao/c104028/c7678458/content.shtml"
         ]
       ]
     },
     {
-      "title": "为前台与法规部制作来源核对提纲",
-      "summary": "用本期案例区分处分、调查和判决公告。",
-      "outcome": "减少把旧决定或未裁定指控写成新裁决。",
+      "title": "在对外资料中标明程序日期",
+      "summary": "分别记录公告、决定、判决与生效日。",
+      "outcome": "避免将上月判决或未生效修订写作本周新事实。",
       "sources": [
         [
           "本期周报",
-          "archive/2026-12-13.html"
+          "archive/2026-12-20.html"
         ]
       ]
     }
   ],
-  "previewNote": "布局及表述示例，依据2026.12.07–12.13公开资料；合同历史参考不作为本周新闻。"
+  "previewNote": "布局及表述示例，依据2026.12.14–12.20公开资料；合同历史参考不作为本周新闻。"
 }

@@ -1,6 +1,6 @@
 {
-  "periodId": "2026-12-13",
-  "reviewedAt": "2026-12-14",
+  "periodId": "2026-12-20",
+  "reviewedAt": "2026-12-21",
   "knowledge": [
     {
       "id": "C1",
@@ -56,80 +56,80 @@
     {
       "id": "K1",
       "module": "立法动态",
-      "title": "基金税务优惠修例获立法会通过",
-      "publisher": "香港特区政府",
-      "date": "2026-12-09",
-      "kind": "法案通过公告",
+      "title": "基金税制修订刊宪及核证取消",
+      "publisher": "香港特区政府／HKMA",
+      "date": "2026-12-18",
+      "kind": "已刊宪条例及监管公告",
       "region": "香港",
-      "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
-      "fact": "修例扩大基金及合资格投资范围，加入税务申报及经济实质要求；有关措施适用于2025/26及其后课税年度。"
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121700515.htm",
+      "fact": "修订条例刊宪；金管局基金核证自2025/26课税年度起不再要求。"
     },
     {
       "id": "K2",
       "module": "监管更新",
-      "title": "GEM并入主板及受限制交易机制咨询",
-      "publisher": "HKEX",
-      "date": "2026-12-11",
-      "kind": "咨询文件",
+      "title": "客户资料外泄报告及保护通函",
+      "publisher": "SFC",
+      "date": "2026-12-15",
+      "kind": "通函",
       "region": "香港",
-      "url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en",
-      "fact": "拟设主板18D章及受限制交易机制；2027年2月12日截止意见。"
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC86",
+      "fact": "持牌机构实际或疑似客户资料外泄须即时报告SFC，并尽快通知相关机构和受影响客户。"
     },
     {
       "id": "K3",
       "module": "判例及执法",
-      "title": "SFC徐涛员工交易纪律处分",
+      "title": "潘高峰永久禁入",
       "publisher": "SFC",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "kind": "牌照纪律处分",
       "region": "香港",
-      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210",
-      "fact": "前持牌代表因个人交易及伪造账户结单被禁入21个月。"
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/enforcement-news/doc?refNo=26PR213",
+      "fact": "SFC对前负责人员作出永久禁入，涉及擅自转移及出售客户股票。"
     },
     {
       "id": "K4",
       "module": "判例及执法",
-      "title": "宁波国钰基金财产挪用监管措施",
-      "publisher": "宁波证监局",
-      "date": "2026-12-09公开；12月8日决定",
-      "kind": "警示函",
+      "title": "北京和通天下基金赎回警示函",
+      "publisher": "北京证监局",
+      "date": "2026-12-18公开；12月4日决定",
+      "kind": "行政监管措施",
       "region": "内地",
-      "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml",
-      "fact": "监管局指出挪用基金财产、关联混同、适当性及披露缺口。"
+      "url": "https://www.csrc.gov.cn/beijing/c105547/c7678665/content.shtml",
+      "fact": "监管局指出未按基金合同办理赎回申请。"
     },
     {
       "id": "K5",
       "module": "监管更新",
-      "title": "SEC投资顾问留档提案",
+      "title": "SEC撤销NMS跨市场成交规则",
       "publisher": "SEC",
-      "date": "2026-12-10",
-      "kind": "征求意见提案",
+      "date": "2026-12-18",
+      "kind": "已通过但未生效修订",
       "region": "美国",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-      "fact": "拟修订投资顾问留档及非批准渠道通信规则，尚未生效。"
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "fact": "撤销Rule 611和610(e)，在联邦公报刊登后180日生效。"
     }
   ],
   "judgments": [
     {
       "id": "J1",
-      "key": "tax",
-      "category": "立法变化",
-      "title": "基金税务优惠扩展伴随申报与实质要求",
-      "observation": "香港立法会本周通过相关修例，政府称措施适用于2025/26及其后课税年度。",
-      "impact": "基金及附带权益安排需同时评估优惠资格和新增申报、实质证明。",
-      "qualification": "实施细节待税务局指引及最终刊宪文本；不得仅据新闻稿作个案税务判断。",
+      "key": "client-data",
+      "category": "监管变化",
+      "title": "客户资料事故通报与外判访问控制需同步检视",
+      "observation": "SFC本周通函列明实际或疑似客户资料外泄的报告和通知要求。",
+      "impact": "持牌机构须核对事故升级、客户通知及供应商访问权限。",
+      "qualification": "通函重申既有守则要求；技术措施须按业务和资料敏感度实施。",
       "sourceIds": [
-        "K1"
+        "K2"
       ]
     },
     {
       "id": "J2",
-      "key": "staff-fund-controls",
+      "key": "fund-controls",
       "category": "执法关注点",
-      "title": "员工交易隐瞒与基金财产隔离缺口均见于本周措施",
-      "observation": "SFC对资产管理机构前代表作出纪律处分；宁波证监局公布基金财产挪用警示函。",
-      "impact": "相关机构可复核员工外部账户、预先审批、结单核查及基金资金流。",
-      "qualification": "两案分属不同法域和程序，不能推断统一规则或长期趋势。",
+      "title": "客户资产、赎回合同与私募运营控制受到检视",
+      "observation": "SFC永久禁入案涉及客户股票；北京证监局公布未按合同处理赎回的警示函。",
+      "impact": "香港及内地业务可分别核对客户资产操作授权、赎回条款和处理记录。",
+      "qualification": "两案分属不同法域和法律程序，不能据此推断统一规则或行业趋势。",
       "sourceIds": [
         "K3",
         "K4"
@@ -164,23 +164,23 @@
   "strategies": [
     {
       "id": "S1",
-      "title": "复核基金税务优惠适用及证明材料",
+      "title": "复核资料外泄升级与通知流程",
       "judgmentIds": [
         "J1"
       ],
-      "rationale": "修例已获通过，同时引入申报和实质要求。",
-      "condition": "涉及香港基金豁免、家族投资工具或附带权益的业务。",
-      "action": "按最终条文和税务局指引核对基金定义、合资格投资、申报及香港实质记录。"
+      "rationale": "SFC通函明确事故报告和客户通知的时间要求。",
+      "condition": "持牌法团、持牌虚拟资产交易平台及有联系实体持有客户资料。",
+      "action": "抽查资料分类、外判访问、内部升级、监管通报和通知模板。"
     },
     {
       "id": "S2",
-      "title": "抽查员工交易与基金财产隔离",
+      "title": "核对客户资产操作与合同赎回",
       "judgmentIds": [
         "J2"
       ],
-      "rationale": "本周两类措施提供具体控制缺口。",
-      "condition": "按香港及内地业务分别确认适用要求。",
-      "action": "核对外部证券账户、结单真实性、预先审批及基金与关联方资金往来。"
+      "rationale": "本周处分和监管措施显示具体控制缺口。",
+      "condition": "依香港或内地适用业务及基金文件确认职责。",
+      "action": "复核资产转移双人审批、异常交易监测、基金赎回申请和回复记录。"
     },
     {
       "id": "S3",
@@ -206,20 +206,20 @@
   "training": [
     {
       "id": "T1",
-      "title": "基金税务修例与申报证据",
+      "title": "客户资料事故通报与外判访问",
       "audiences": [
         "前台同事",
         "法规部"
       ],
       "status": "培训提纲草稿 · 待复核",
       "sourceIds": [
-        "K1"
+        "K2"
       ],
       "objectives": [
-        "区分已获通过修例与待发实施指引。",
-        "列出优惠资格、申报和经济实质所需的证据。"
+        "区分实际及疑似外泄的报告要求。",
+        "列出客户通知、权限复核与供应商管理的证据。"
       ],
-      "exercise": "以假设私募基金架构列出需要向税务顾问进一步核实的问题。"
+      "exercise": "以假设数据外泄场景列出内部升级和对外通报节点。"
     },
     {
       "id": "T2",
